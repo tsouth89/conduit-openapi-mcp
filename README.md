@@ -1,6 +1,6 @@
 # toolport-openapi-mcp
 
-[![CI](https://github.com/tsouth89/toolport-openapi-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/tsouth89/toolport-openapi-mcp/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/toolport-openapi-mcp.svg)](https://www.npmjs.com/package/toolport-openapi-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![CI](https://github.com/btsouth/toolport-openapi-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/btsouth/toolport-openapi-mcp/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/toolport-openapi-mcp.svg)](https://www.npmjs.com/package/toolport-openapi-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Turn any OpenAPI / Swagger spec into an MCP server.** One tool per endpoint, zero code.
 
